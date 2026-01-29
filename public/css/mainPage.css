@@ -1,0 +1,143 @@
+.top-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+    height: 80px;  
+    margin-top: 1rem;
+}
+
+.top-bar h1 {
+    margin: 0;
+    text-align: center;
+}
+
+
+.plus-icon {
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.messagesBoard{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.singleMessage{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    background-color: var(--light);
+    padding: 1rem 1.5rem;
+    border-radius: 2rem;
+    width: 90%;
+}
+.InfoSingleMessage {
+    display: grid;
+    grid-template-rows: auto auto;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;    
+    justify-content: space-between;
+}
+
+.header h3 {
+    margin: 0;
+}
+
+.header small {
+    line-height: 1;
+}
+.InfoSingleMessage p{
+    grid-column: 1/3;
+    display: flex;
+}
+.icon-view-div{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+.InfoSingleMessageView{
+    display: grid;
+    grid-template-rows: auto auto;
+    align-self: center;
+    margin-top: 6rem;
+    background-color: var(--light);
+    padding: 1rem 1.5rem;
+    border-radius: 2rem;
+    width: 90%;
+}
+
+.headerView {
+    display: flex;
+    align-items: center;    
+    justify-content: space-between;
+}
+
+.headerView h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.headerView small {
+    line-height: 1;
+    font-size: 1rem;
+}
+.InfoSingleMessageView p{
+    grid-column: 1/3;
+    display: flex;
+    font-size: 1.1rem;
+}
+
+@media screen and (min-width: 1024px){
+    .singleMessage{
+        width: 70%;
+    }
+    .header small {
+        margin-left: 15rem;
+    }
+    .plus-icon {
+        right: 7rem;
+    }
+    .InfoSingleMessageView{
+        margin-top: 7rem;
+        background-color: var(--light);
+        padding: 1.5rem 2rem;
+        border-radius: 2.5rem;
+        width: 70%;
+    }
+ 
+
+    .headerView h3 {
+        font-size: 2rem;
+    }
+
+    .headerView small {
+        font-size: 1.2rem;
+    }
+    .InfoSingleMessageView p{
+        font-size: 1.5rem;
+    }
+
+    .header h3 {
+        font-size: 1.8rem;
+    }
+
+    .header small {
+        font-size: 1rem;
+    }
+    .InfoSingleMessage p{
+        font-size: 1.3rem;
+    }
+
+}

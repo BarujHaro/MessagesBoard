@@ -1,0 +1,24 @@
+
+app.js search the route "/" and find  app.use("/",indexroute)
+->
+indexroutes look for the function that manage the GET method and finds indexRoutes.get("/", getMessages)
+->
+Run getMessafes() from the controller
+->
+getMessages() get the data from the messages array
+->
+Calls to res.render("index", {title: "Message Board", messages: messages})
+->
+express combine the template index.ejs with the data
+->
+Generate the HTML to be sended to the browser
+
+
+
+
+ The VIEWS in express work similar to the pages in react
+    React: client-side rendering: The browser download a html with javascript
+    It doesnt need to reload
+EJS/Views:
+    Server-side rendering: The server generates different HTML files for each routes
+    It needs to reload with each clic

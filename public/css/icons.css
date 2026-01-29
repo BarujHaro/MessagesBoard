@@ -1,0 +1,70 @@
+
+
+.plus-icon, .view-icon, .back-icon{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    text-decoration: none;
+    color: var(--hard);
+    font-weight: 500;
+}
+
+.view-icon:hover {
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+}
+
+.plus-icon:hover, .back-icon:hover {
+    transform: translateY(-50%) scale(1.1);
+    transition: all 0.3s ease;
+}
+
+.plus-icon:hover::before, .view-icon:hover::before, .back-icon:hover::before {
+    filter: brightness(0) saturate(100%) invert(72%) sepia(17%) saturate(174%) hue-rotate(185deg) brightness(91%) contrast(90%);
+}
+
+.plus-icon::before, .view-icon::before, .back-icon::before {
+    content: "";
+    display: inline-block;
+    filter: brightness(0) saturate(100%) invert(20%) sepia(10%) saturate(900%) hue-rotate(195deg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.plus-icon::before {
+    width: 30px;
+    height: 30px;
+    background-image: url('/img/plus.png');
+}
+
+.view-icon::before {
+    width: 28px;
+    height: 28px;
+    background-image: url('/img/view.png');
+}
+
+.back-icon::before {
+    width: 30px;
+    height: 30px;
+    background-image: url('/img/back.png');
+}
+
+@media screen and (min-width: 1024px){
+
+    .plus-icon::before, .back-icon::before {
+        width: 38px;
+        height: 38px;
+    }
+
+    .view-icon::before {
+        width: 35px;
+        height: 35px;
+    }
+
+}

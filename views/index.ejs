@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Inserts the value of 'title' pass through the controller -->
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div  class="top-bar">
+        <h1><%= title %></h1>
+        <!-- link to the form page -->
+        <div><a href="/new"  class="plus-icon"></a></div>
+    </div>
+
+    
+    
+    <div class="messagesBoard">
+        <!-- if there are messages -->
+        <% if (messages && messages.length > 0) { %>
+            <!-- loop for each message -->
+            <% messages.forEach((message, index) => { %>
+                <div class="singleMessage">
+                    <!-- Show the data from the messages array -->
+                    <div class="InfoSingleMessage">
+                        <div class="header">
+                            <h3>User: <%= message.user %></h3>
+                            <small>Date: <%= message.added.toLocaleString() %></small>
+                        </div>
+                        <p>Message: <%= message.text %></p>
+                    </div>
+
+                    <div class="icon-view-div"><a href="/message/<%= index %>" class="view-icon"></a></div>
+
+                </div>
+            <% }); %>
+        <% } else { %>
+            <p>No messages yet.</p>
+        <% } %>
+    </div>
+</body>
+</html>

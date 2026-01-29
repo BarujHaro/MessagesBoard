@@ -1,0 +1,33 @@
+@import "./icons.css";
+@import "./mainPage.css";
+@import "./formPage.css";
+
+:root {
+    --bg: #F0F0DB;
+    --light: #E1D9BC;
+    --soft: #a5aab7;
+    --hard: #30364F; 
+
+}
+
+
+* {
+  box-sizing: border-box;
+}
+html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: var(--hard);
+    background-color: var(--bg);
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: "Book Antiqua", Palatino, "Palatino Linotype", "Palatino LT STD", Georgia, serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
